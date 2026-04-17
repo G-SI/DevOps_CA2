@@ -51,6 +51,8 @@ If you have Docker installed and running, you can containerize the application:
    ```
 2. **Run the container:**
    ```bash
+
+   
    docker run -d -p 3000:3000 --name node-api-container node-api
    ```
 The app will then be available on `http://localhost:3000/health`.
